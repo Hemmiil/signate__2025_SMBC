@@ -1,0 +1,9 @@
+.DS_Store
+/data/
+/env/
+/06271347/
+/result/
+/catboost_info/
+*.npy
+*.csv
+__pycache__/
